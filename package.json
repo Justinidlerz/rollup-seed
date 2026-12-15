@@ -16,7 +16,7 @@
     "parcel",
     "typescript"
   ],
-  "author": "Justinidlerz <zqc.sunny@gmail.com>",
+  "author": "Justinidlerz",
   "license": "MIT",
   "devDependencies": {
     "@babel/core": "^7.0.0-0",
